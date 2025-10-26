@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animalitos bonitos </title> 
+    <link rel="icon" href="logo gatito.png">
+</head>
+
+<body>
+    <h1>Animalitos bonitos</h1>
+    <p>Visita esta pagina para conocer animalitos
+        <a href="https://www.nationalgeographic.com.es/animales" target="_blank">link</a>
+    </p>
+    <img src="logo gatito.png" alt="logo gatito" weight="200">
+
+    <p>A continuación déjanos tus datos para mas adelante poder pedirte una foto de tu mascota y poder usarla para nuestro calendario de mascotas</p>
+
+    <form id="content-form">
+
+        <fieldset>
+            <legend>Datos de contacto</legend>
+            <label>Nombre:
+                <input type="text" placeholder="Escribe aqui tu nombre" required>
+            </label>
+            <p></p>
+            <label>Email:
+                <input type="email" placeholder="Escribe aqui tu email" required>
+            </label>
+            <p></p>
+            <label>Telefono:
+                <input type="number" placeholder="Escribe aqui tu numero de telefono" required>
+            </label>
+            <p></p>
+            <label>Fecha:
+                <input type="date" placeholder="Escribe aqui tu fecha de nacimiento" required>
+            </label>
+            <p></p>
+
+    
+        </fieldset> 
+
+        <fieldset>
+
+            <legend>Género del gatito</legend>
+
+            <fieldset>
+            <input type="radio" name="tamaño_gatito" value="macho">
+            <label>Macho</label>
+            <p></p>
+
+            <input type="radio" name="tamaño_gatito" value="hembra">
+            <label>Hembra</label>
+            <p></p> 
+
+            </fieldset>
+
+        </fieldset>
+        <fieldset>
+            <legend>Caracteristicas que tiene</legend>
+
+            <input type="checkbox" name="Caracteristicas" value="pelo largo">
+            <label>Pelo largo</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="pelo corto">
+            <label>Pelo corto</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="ojos azules">
+            <label>Ojos azules</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="grande">
+            <label>Grande</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="ojos verdes">
+            <label>Ojos verdes</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="amoroso">
+            <label>Amoroso</label>
+            <p></p>
+
+            <input type="checkbox" name="Caracteristicas" value="jugueton">
+            <label>Juguetón</label>
+            <p></p>
+
+        </fieldset>
+
+        <fieldset>
+            <label>Comida preferidas</label>
+            <select id="comida" name="comida[]" multiple size="5">
+                <option value="comida humeda">Comida húmeda</option>
+                <option value="pienso">Pienso</option>
+                <option value="atun">Atún</option>
+                <option value="jamon de york">Jamón de York</option>
+                <option value="yogurt">Yogurt</option>
+                <option value="pescado">Pescado</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Curiosidades de tu mascota y foto</legend>
+            <label>Curiosidades:</label>
+            <textarea rows="15" cols="50" placeholder="Cuentanos más sobre tu gatuso"></textarea>
+            <p></p>
+
+            <label>Adjunta foto:</label>
+            <input type="photo" accept=".jpg, .png">
+            <p></p>
+
+            <label>Cargando fichero</label>
+            <progress value="70" max="100"></progress>
+
+        </fieldset>
+
+    <button type="submit">Enviar</button>
+
+</form>
+    
+</body>
+
+</html>
